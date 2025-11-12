@@ -1,0 +1,20 @@
+{
+  "name": "Wordle Solver Assistant",
+  "short_name": "Wordle Solver",
+  "description": "Intelligent Wordle puzzle solver with 15,000+ word dictionary",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%23667eea' rx='100'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-size='280' fill='white' font-family='Arial, sans-serif' font-weight='bold'%3E🔤%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["games", "productivity", "utilities"],
+  "screenshots": []
+}
